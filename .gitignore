@@ -1,0 +1,13 @@
+__pycache__/
+*.nds
+*.sav
+*.bin
+*.pkl
+*.xdelta
+_assets/
+src/
+build/
+work/
+gemini_*
+opus_*
+reply_*.md
