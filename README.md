@@ -61,7 +61,7 @@ A full dump should match this table. A dump trimmed to 469,515,692 bytes has dif
 
 1. Download `ie3-ogre-ds-english.xdelta` from the [latest release](https://github.com/Akoi89/ie3-ogre-ds-english-patch/releases/latest), under Assets. If you have the zip from romhacking.net, extract it and use the `.xdelta` inside.
 2. Make a copy of your dump, because Delta Patcher changes the file you pick. Name the copy `Inazuma Eleven 3 The Ogre (English).nds`. If Windows doesn't show `.nds` at the end of your dump's name, don't type it in the new name either.
-3. Open Delta Patcher, which runs on Windows, macOS and Linux. Pick the copy, not your original dump, as the original file, pick the patch, and press **Apply patch**. When it says the patch was applied, the copy is the English game.
+3. Open Delta Patcher, which runs on Windows, macOS and Linux. Choose the copy you made in step 2 as the original file, choose the patch, and press **Apply patch**. When it says the patch was applied, the copy is the English game.
 4. Put that `.nds` on your flashcart, or open it in your emulator.
 
 To check the result, compare it with this table. On Windows, open the folder the file is in, type `powershell` in the address bar, press Enter, and run `Get-FileHash -Algorithm SHA1 "Inazuma Eleven 3 The Ogre (English).nds"` to see its SHA-1.
